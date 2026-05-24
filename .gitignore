@@ -1,0 +1,25 @@
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / caches
+*.log
+.cache/
+.parcel-cache/
+
+# Node (in case a build is added later)
+node_modules/
+dist/
+build/
+.npm/
+
+# Local env
+.env
+.env.local
